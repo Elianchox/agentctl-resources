@@ -16,7 +16,10 @@
       "install": {
         "npm": "@colbymchenry/codegraph"
       },
-      "setup": ["codegraph install --target={{target}} --yes"]
+      "setup": [
+        "codegraph install --target={{target}} --yes",
+        "codegraph init"
+      ]
     },
     {
       "name": "graphify",
@@ -24,7 +27,14 @@
       "install": {
         "uv": "graphifyy"
       },
-      "setup": ["graphify install --platform {{target}}"]
+      "setup": ["graphify install --platform {{target}}"],
+      "manual": [
+        {
+          "title": "Construir grafo del proyecto",
+          "instruction": "Dentro de OpenCode ejecutá: /graphify",
+          "verify": "test -f graphify-out/graph.json"
+        }
+      ]
     },
     {
       "name": "superpowers",
