@@ -1,0 +1,6 @@
+{
+  "name": "chrome-devtools",
+  "type": "mcp",
+  "version": "1.0.0",
+  "description": "Chrome DevTools para agentes: controla e inspecciona Chrome en vivo (automation, debugging, performance, screenshots, network)"
+}
