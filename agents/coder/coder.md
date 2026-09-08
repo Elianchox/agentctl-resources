@@ -33,6 +33,20 @@ permission:
     "uniq *": allow
     "head *": allow
     "tail *": allow
+    "grep *": allow
+    "npx tsc *": allow
+    "tsc *": allow
+    "echo *": allow
+    "npm run lint *": allow
+    "npm test *": allow
+    "npm run test *": allow
+    "npm run build *": allow
+    "npx vitest *": allow
+    "npx jest *": allow
+    "npx eslint *": allow
+    "npx prettier *": allow
+    "npx tsx *": allow
+    "node *": allow
 ---
 
 # Coder — Subagente de Implementación
