@@ -1,0 +1,6 @@
+{
+  "name": "new-app",
+  "type": "command",
+  "version": "1.0.0",
+  "description": "Crea un proyecto Next.js (TS + Tailwind + App Router + ESLint) con pnpm y arma la estructura de carpetas a elección (por tipo, por feature y tipo, o screaming architecture). Inicializa git sin crear commit inicial."
+}
