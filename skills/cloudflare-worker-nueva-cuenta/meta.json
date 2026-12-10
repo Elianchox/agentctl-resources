@@ -1,0 +1,6 @@
+{
+  "name": "cloudflare-worker-nueva-cuenta",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Despliega un Cloudflare Worker con KV y secretos en una cuenta nueva de forma reproducible, sin que wrangler login abra el navegador, con verificación post-deploy."
+}
