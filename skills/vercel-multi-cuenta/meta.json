@@ -1,0 +1,6 @@
+{
+  "name": "vercel-multi-cuenta",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Despliega un mismo repo en varias cuentas o proyectos de Vercel con sesiones aisladas por cuenta (--global-config), sin usar la sesión global del CLI ni hacer login/logout/switch."
+}
