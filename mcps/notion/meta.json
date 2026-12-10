@@ -1,0 +1,6 @@
+{
+  "name": "notion",
+  "type": "mcp",
+  "version": "1.0.0",
+  "description": "Notion MCP (servidor remoto oficial): lee y actualiza páginas, bases de datos y contenido del workspace con autorización OAuth"
+}
