@@ -1,0 +1,6 @@
+{
+  "name": "azure-multi-cuenta",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Despliega en Azure en una o varias cuentas/suscripciones con las skills oficiales azure-prepare, azure-validate y azure-deploy: esta skill decide DÓNDE (cuenta, alias y sesión vía AZ run / AZ bg) y azure-deploy decide CÓMO, sin usar MCP de escritura ni la sesión global."
+}
